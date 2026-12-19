@@ -1,6 +1,17 @@
-<!-- Banner superior -->
+<!-- Banner superior (SVG nativo sin errores XML ni dependencias externas) -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:0ea5e9&height=180&section=header&text=Wilder%20Heredia&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Linux%20%26%20Homelab%20Enthusiast&descAlignY=60&descSize=18" width="100%" alt="Banner" />
+  <svg width="100%" height="180" viewBox="0 0 900 180" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Wilder Heredia Banner">
+    <defs>
+      <linearGradient id="bannerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+        <stop offset="0%" stop-color="#0f172a" />
+        <stop offset="50%" stop-color="#1e293b" />
+        <stop offset="100%" stop-color="#0ea5e9" />
+      </linearGradient>
+    </defs>
+    <path fill="url(#bannerGrad)" d="M0,0 L900,0 L900,132 Q750,178 600,136 T300,142 T0,124 Z" />
+    <text x="50%" y="76" text-anchor="middle" fill="#ffffff" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="48" font-weight="700">Wilder Heredia</text>
+    <text x="50%" y="114" text-anchor="middle" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="18">Full Stack Developer - Linux and Homelab</text>
+  </svg>
 </p>
 
 <!-- Subtítulo animado -->
@@ -89,6 +100,16 @@
 
 ---
 
+<!-- Footer SVG limpio -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,50:1e293b,100:0f172a&height=100&section=footer" width="100%" />
+  <svg width="100%" height="100" viewBox="0 0 900 100" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Footer">
+    <defs>
+      <linearGradient id="footerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+        <stop offset="0%" stop-color="#0ea5e9" />
+        <stop offset="50%" stop-color="#1e293b" />
+        <stop offset="100%" stop-color="#0f172a" />
+      </linearGradient>
+    </defs>
+    <path fill="url(#footerGrad)" d="M0,38 Q225,4 450,42 T900,32 L900,100 L0,100 Z" />
+  </svg>
 </p>
