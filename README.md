@@ -2,7 +2,7 @@
 
 <p align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:0ea5e9&height=180&section=header&text=Wilder%20Heredia&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20-%20Linux%20and%20Homelab&descAlignY=60&descSize=18" width="100%" alt="Banner" />
+<img src="./assets/banner.svg" width="100%" alt="Banner" />
 
 </p>
 
@@ -180,7 +180,6 @@
 
 <p align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,50:1e293b,100:0f172a&height=100&section=footer" width="100%" />
-
+<img src="./assets/footer.svg" width="100%" alt="Footer" />
 </p> 
 
